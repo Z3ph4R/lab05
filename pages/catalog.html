@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Каталог послуг - Михайлюк Валентин">
+    <title>Каталог послуг | Михайлюк Валентин</title>
+    
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    
+    <script src="../js/main.js" defer></script>
+    <script type="module" src="../js/catalog.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <button class="burger" aria-label="Меню">☰</button>
+            
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html">Про мене</a></li>
+                    <li><a href="catalog.html" class="active">Каталог послуг</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <button class="theme-toggle" aria-label="Змінити тему">🌓</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="catalog-section">
+            <div class="section-header">
+                <h1>Каталог послуг</h1>
+                <button id="add-new-btn" class="btn btn-primary">
+                    + Додати послугу
+                </button>
+            </div>
+
+            <p class="section-subtitle">Оберіть послугу, яка вам потрібна</p>
+
+            <!-- Controls -->
+            <div class="catalog-controls">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Пошук послуг...">
+                </div>
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Усі</button>
+                    <button class="filter-btn" data-filter="landing">Лендінги</button>
+                    <button class="filter-btn" data-filter="corporate">Корпоративні</button>
+                    <button class="filter-btn" data-filter="ecommerce">Інтернет-магазини</button>
+                </div>
+
+                <select id="sort-select" class="sort-select">
+                    <option value="default">За замовчуванням</option>
+                    <option value="price-low">Ціна: за зростанням</option>
+                    <option value="price-high">Ціна: за спаданням</option>
+                </select>
+            </div>
+
+            <!-- Стани -->
+            <div id="loading" class="loading-state">
+                <div class="loader"></div>
+                <p>Завантаження послуг...</p>
+            </div>
+
+            <div id="error-block" class="error-state" style="display: none;">
+                <h3>😕 Не вдалося завантажити дані</h3>
+                <p id="error-message">Перевірте з'єднання з сервером або оновіть сторінку.</p>
+                <button onclick="location.reload()" class="btn btn-primary">Оновити сторінку</button>
+            </div>
+
+            <div id="empty-block" class="empty-state" style="display: none;">
+                <h3>Нічого не знайдено</h3>
+                <p>Спробуйте змінити параметри пошуку або фільтри</p>
+            </div>
+
+            <!-- Каталог карток -->
+            <div id="catalog-container" class="catalog-grid">
+                <!-- Картки генеруються через JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span class="current-year"></span> Михайлюк Валентин. Всі права захищені.</p>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Вгору" -->
+    <button class="back-to-top" aria-label="Вгору">↑</button>
+</body>
+</html>

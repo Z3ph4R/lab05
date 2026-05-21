@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Про мене - студент, який вивчає Front-end розробку.">
+    <title>Про мене</title>
+    
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html" class="active">Про мене</a></li>
+                    <li><a href="catalog.html" class="active">Каталог послуг</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <!-- Кнопка перемикача теми -->
+            <button class="theme-toggle" aria-label="Перемкнути тему">
+                🌓
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h1>Про мене</h1>
+            <p>Привіт! Я студент, який вивчає створення сучасних веб-сайтів. Ця сторінка демонструє роботу з медіа-елементами.</p>
+
+            <h2>Моє відео</h2>
+            <video controls>
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                <p>Ваш браузер не підтримує відео.</p>
+            </video>
+
+            <h2>Мій улюблений трек</h2>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                <p>Ваш браузер не підтримує аудіо.</p>
+            </audio>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Михайлюк Валентин</p>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Вгору" -->
+    <button class="back-to-top" aria-label="Вгору">↑</button>
+</body>
+</html>

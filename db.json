@@ -1,0 +1,41 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "title": "Landing Page",
+      "category": "landing",
+      "price": 5000,
+      "duration": "7 днів",
+      "description": "Сучасний продаючий лендінг під ключ з анімаціями та адаптивністю.",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "title": "Корпоративний сайт",
+      "category": "corporate",
+      "price": 12000,
+      "duration": "14 днів",
+      "description": "Багатосторінковий сайт для компанії з особистими кабінетами.",
+      "featured": true
+    },
+    {
+      "id": "3",
+      "title": "Інтернет-магазин",
+      "category": "ecommerce",
+      "price": 25000,
+      "duration": "21 день",
+      "description": "Повнфункціональний магазин з кошиком і оплатою.",
+      "featured": false
+    },
+    {
+      "title": "Оптимус Прайм",
+      "category": "Інтернет-магазин",
+      "price": 99999,
+      "duration": "10 днів",
+      "description": "Автоботи",
+      "featured": false,
+      "id": "KMFqTop9ueU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

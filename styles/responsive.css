@@ -1,0 +1,94 @@
+/* =============================================
+   responsive.css — Адаптивність для всього сайту
+   ============================================= */
+
+   @media (max-width: 992px) {
+    .catalog-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    /* Header */
+    .site-header .container {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .nav-list {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: rgba(30, 58, 138, 0.98);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        padding: 20px;
+        gap: 8px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        z-index: 999;
+    }
+
+    .nav-list.active {
+        display: flex;
+    }
+
+    .nav-list a {
+        padding: 14px 20px;
+        font-size: 1.1rem;
+    }
+
+    /* Catalog Controls */
+    .catalog-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .filters {
+        justify-content: center;
+    }
+
+    /* Catalog Cards */
+    .catalog-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card img {
+        height: 180px;
+    }
+
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    .contact-section {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .catalog-controls {
+        padding: 0 10px;
+    }
+
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 1.6rem;
+    }
+}

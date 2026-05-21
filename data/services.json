@@ -1,0 +1,76 @@
+{
+    "services": [
+      {
+        "id": 1,
+        "title": "Landing Page",
+        "category": "landing",
+        "price": 5000,
+        "duration": "7 днів",
+        "level": "Початковий",
+        "rating": 4.8,
+        "image": "../assets/img/landing.jpg",
+        "description": "Сучасний продаючий лендінг під ключ з анімаціями та адаптивністю.",
+        "featured": true
+      },
+      {
+        "id": 2,
+        "title": "Корпоративний сайт",
+        "category": "corporate",
+        "price": 12000,
+        "duration": "14 днів",
+        "level": "Середній",
+        "rating": 4.9,
+        "image": "../assets/img/corporate.jpg",
+        "description": "Багатосторінковий сайт для компанії з особистими кабінетами.",
+        "featured": true
+      },
+      {
+        "id": 3,
+        "title": "Інтернет-магазин",
+        "category": "ecommerce",
+        "price": 25000,
+        "duration": "21 день",
+        "level": "Складний",
+        "rating": 4.7,
+        "image": "../assets/img/shop.jpg",
+        "description": "Повнфункціональний магазин з кошиком, фільтрами та оплатою.",
+        "featured": false
+      },
+      {
+        "id": 4,
+        "title": "Портфоліо розробника",
+        "category": "landing",
+        "price": 4000,
+        "duration": "5 днів",
+        "level": "Початковий",
+        "rating": 5.0,
+        "image": "../assets/img/portfolio.jpg",
+        "description": "Стильне портфоліо для фрілансера або спеціаліста.",
+        "featured": false
+      },
+      {
+        "id": 5,
+        "title": "Блог або новинний сайт",
+        "category": "corporate",
+        "price": 8000,
+        "duration": "10 днів",
+        "level": "Середній",
+        "rating": 4.6,
+        "image": "../assets/img/blog.jpg",
+        "description": "Сайт з системою публікації статей та коментарями.",
+        "featured": false
+      },
+      {
+        "id": 6,
+        "title": "Освітня платформа",
+        "category": "ecommerce",
+        "price": 18000,
+        "duration": "25 днів",
+        "level": "Складний",
+        "rating": 4.5,
+        "image": "../assets/img/education.jpg",
+        "description": "Платформа для курсів з особистими кабінетами студентів.",
+        "featured": true
+      }
+    ]
+  }
